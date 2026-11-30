@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Bermuda Royale</string>
+    <string name="loading_title">BERMUDA ROYALE</string>
+    <string name="loading_subtitle">Preparing 3D Island &amp; Season 1 Sakura...</string>
+    <string name="error_load_failed">Unable to initialize 3D game view.</string>
+    <string name="action_retry">Retry</string>
+</resources>

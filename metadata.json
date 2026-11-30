@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sigma",
+  "description": "2018-inspired 3D third-person battle royale survival game with Season 1 Sakura Elite Pass, Daily 500 Diamonds check-in, Bermuda island landmarks, and Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
